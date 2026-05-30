@@ -6,10 +6,10 @@ import type { UpNextLesson, UserProfile } from "@/types";
  * goal stay consistent across every tile.
  */
 export const USER: UserProfile = {
-  name: "Ayush Sharma",
-  firstName: "Ayush",
+  name: "Radhika Sharma",
+  firstName: "Radhika",
   role: "Software Engineering track",
-  initials: "AS",
+  initials: "RS",
   streakDays: 12,
   weeklyGoal: { completed: 4, target: 5 },
   focusMinutesToday: 95,
